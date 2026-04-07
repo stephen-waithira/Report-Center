@@ -1,0 +1,12 @@
+{
+  "name": "simple-data-comparator",
+  "version": "1.0.0",
+  "description": "Compare Excel/CSV files from different sources",
+  "type": "module",
+  "scripts": {
+    "compare": "node scripts/compare.js"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
